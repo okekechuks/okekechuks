@@ -21,4 +21,4 @@ I'm a **Full-Stack Developer with a frontend focus**, building modern web applic
 🎮 Gaming
 📚 Learning new technologies and exploring interesting things online
 
-If you want to contact me check out my socials through:  
+If you want to contact me check out my socials through: [Click me](https://mycmsportfolio.vercel.app/)
