@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[View my portfolio](https://mycmsportfolio.vercel.app/)
+
 <!--
 **okekechuks/okekechuks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
