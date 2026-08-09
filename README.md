@@ -1,18 +1,24 @@
-## Hi there 👋
+# Hi, I'm Chuka 👋
 
-[View my portfolio](https://mycmsportfolio.vercel.app/)
+I'm a **Full-Stack Developer with a frontend focus**, building modern web applications with clean interfaces, reliable APIs, and practical user experiences.
 
-<!--
-**okekechuks/okekechuks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Tech Stack
 
-Here are some ideas to get you started:
+* Frontend: JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS, Framer Motion and a little bit of angular lol
+* State & UI: Zustand, React Query, Lucide React
+* Backend: Node.js, Express, C#, .NET / ASP.NET Core, REST APIs
+* Databases & Services: PostgreSQL, MySQL, SQL, Supabase
+* Tools: Git, GitHub, Docker, Postman, WSL/Linux, among others....
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### Currently Working On
+
+* **Skulbee** – EdTech platform where I've been working on frontend modules such as Classes, Timetable, Subjects, and Lesson Notes, along with API integration and testing.
+* **GNFI Church Website** – Building the church's web platform with Next.js, including authentication, role-based access, admin features, and backend integration. (will be live soon!)
+
+### Outside Coding
+
+🎮 Gaming
+📚 Learning new technologies and exploring interesting things online
+
+If you want to contact me check out my socials through:  
