@@ -14,7 +14,8 @@ I'm a **Full-Stack Developer with a frontend focus**, building modern web applic
 ### Currently Working On
 
 * **Skulbee** – EdTech platform where I've been working on frontend modules such as Classes, Timetable, Subjects, and Lesson Notes, along with API integration and testing.
-* **GNFI Church Website** – Building the church's web platform with Next.js, including authentication, role-based access, admin features, and backend integration. (will be live soon!)
+* **GNFI Church Website** – Building the church's web platform with Next.js, including authentication, role-based access, admin features, and backend integration. (is live now (demo run)!)
+[Check it out](https://gnfiwebsite.vercel.app/)
 
 ### Outside Coding
 
